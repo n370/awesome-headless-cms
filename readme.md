@@ -45,6 +45,7 @@ A community curated list of Headless CMS tools, blogs and other resources.
 * [Decoupled CMS is the New Black](http://gadgetopia.com/post/7330) - [@gadgetopia](https://twitter.com/gadgetopia/).
 * [Sitecore as a true headless CMS](https://www.sitecore.net/da-dk/company/blog/356/sitecore-as-a-true-headless-cms-4418) - [@Sitecore](https://twitter.com/Sitecore).
 * [Building Decoupled Sites and Apps with GraphQL and Next.js](https://malloc.fi/building-decoupled-sites-and-apps-with-graphql-and-next-js) - [@velmu](https://twitter.com/velmu).
+* [Headless WordPress visual editing: the tools compared](https://gutenbergcontrolblocks.com/compare/headless-wordpress-visual-editing/) - [@GCBOrg](https://github.com/GCBOrg).
 
 ## Documents
 
