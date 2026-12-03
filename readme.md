@@ -91,6 +91,7 @@ A community curated list of Headless CMS tools, blogs and other resources.
 * [Hygraph](https://hygraph.com/) - Rapidly deliver digital content at scale.
 * [Kentico Kontent](https://kontent.ai/) - A headless CMS loved by both developers and marketers.
 * [KeystoneJS](https://keystonejs.com/) - Configure your schema in JavaScript, and KeystoneJS will generate a powerful GraphQL API and CMS.
+* [Leiho](https://leiho.dev/) - Free, open-source WordPress plugin for headless sites: editors click and edit the real Next.js, Astro or Nuxt front end inside wp-admin, on their ACF fields or built-in content types.
 * [LightCMS](https://metavert.io/) - AI-native headless CMS built with Go and MongoDB. Features REST API, MCP (Model Context Protocol) integration with 41 tools for AI-powered content management, templates, asset management, themes, collections, redirects, and content versioning.
 * [Payload CMS](https://payloadcms.com/) - A self-hosted, headless CMS with code-first configuration, customizable admin panel, and a rich editing experience.
 * [Perch Runaway](https://perchrunway.com/) - A powerful CMS for developing content-centric websites.
